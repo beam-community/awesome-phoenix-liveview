@@ -10,6 +10,7 @@ If you think a new resource should be added, please file an issue or even better
 
 ## Example Repositories
 
+- [Mockatoo Phoenix + Ueberauth](https://github.com/mockatoo/examples/tree/main/ueberauth-phoenix) - Test Phoenix OAuth sign-in with a hosted mock provider in local development and CI - [guide](https://mockatoo.globalunderdog.com/docs/phoenix)
 - [Adoptoss](https://github.com/adoptoposs/adoptoposs) - Connecting people to keep
   open source software projects maintained - [website](https://adoptoposs.org/)
 - [Bonfire](https://github.com/qhwa/bonfire) - A demo project to track book reading using Phoenix LiveView and Event Sourcing - [website](https://bonfire.ooo/)
