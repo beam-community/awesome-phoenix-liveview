@@ -25,6 +25,8 @@ If you think a new resource should be added, please file an issue or even better
 - [Surface](https://hex.pm/packages/surface) - A component based library for Phoenix LiveView
 - [Phoenix LiveView Dropzone](https://hex.pm/packages/phoenix_live_view_dropzone) A Phoenix LiveView compatible file dropzone, using Elm
 
+- [Phoenix Storybook](https://github.com/phoenixframework/phoenix_storybook) - A storybook for your Phoenix components.
+
 ## Courses
 
 - [Pragmatic Studio Phoenix LiveView Course](https://pragmaticstudio.com/phoenix-liveview) - A free course to help you quickly and smartly use LiveView to add dynamic UI features to your Phoenix apps!
